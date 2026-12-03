@@ -128,24 +128,19 @@ A curated list of the best open-source application integration (iPaaS) software,
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global Integration Platform as a Service (iPaaS) market is estimated at **$7.3B–$12.9B in 2025** and projected to reach **$8.9B–$15.9B in 2026** (growing at ~19%–25% CAGR). The sector is **moderately concentrated** at the enterprise top—where legacy software and cloud giants (Oracle, Salesforce/MuleSoft, Boomi, Microsoft, SAP) command the largest revenue shares—while remaining **fragmented** in the mid-market and SMB segments with specialized low-code/no-code and automation-first vendors (Workato, Zapier, Make, Tray.ai).
 
-* [Oracle Integration Cloud (OIC)](https://oracle.com) - Enterprise cloud iPaaS connecting SaaS and on-premises applications (Oracle Fusion, NetSuite, SAP, Salesforce) with pre-built adapters, visual process automation, and B2B EDI.
-
-* [MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com) - Enterprise integration and API management platform unifying iPaaS, ESB, API design, governance, and Anypoint Exchange connectors.
-
-* [Boomi Enterprise Platform](https://boomi.com) - Cloud-native intelligent integration and automation platform offering low-code iPaaS, API management, master data hub, and B2B/EDI management.
-
-* [Workato](https://workato.com) - Enterprise orchestration and iPaaS platform combining low-code workflow automation, API management, embedded integrations, and AI copilots.
-
-* [Zapier](https://zapier.com) - Market-leading no-code workflow automation platform connecting over 7,000 web applications with triggers, multi-step Zaps, tables, interfaces, and AI agents.
-
-* [Make (formerly Integromat)](https://make.com) - Visual cloud automation and integration platform allowing users to design, build, and automate complex branching scenarios across thousands of apps.
-
-* [Tray.io (Tray.ai)](https://tray.ai) - Low-code enterprise integration and AI automation platform enabling teams to build complex API workflows and customer-facing embedded integrations at scale.
-
-* [SnapLogic](https://snaplogic.com) - Generative integration platform using AI-assisted SnapGPT pipelines to connect cloud applications, APIs, and data warehouses without hand-coding.
-
-* [Celigo](https://celigo.com) - Intelligent iPaaS platform specializing in pre-built, AI-assisted integrations across ERP (NetSuite, SAP), CRM, e-commerce, and finance systems.
-
-* [Jitterbit](https://jitterbit.com) - Low-code enterprise iPaaS platform uniting API integration, EDI, app builder, and workflow automation for hybrid cloud environments.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Oracle Integration Cloud (OIC)](https://oracle.com) | Enterprise cloud iPaaS connecting SaaS and on-premises applications (Oracle Fusion, NetSuite, SAP, Salesforce) with pre-built adapters, visual process automation, and B2B EDI. | ~$0.64/hr per Standard Message Pack (5,000 messages/hr, 50 KB/message); ~$1.29/hr Enterprise | 30-day free trial with $300 USD Oracle Cloud credits (no Always Free tier for OIC) | ~$57.4B FY25 revenue ($400B+ market cap) |
+| [MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com) | Enterprise integration and API management platform unifying iPaaS, ESB, API design, governance, and Anypoint Exchange connectors. | $2,000/month billed annually ($24,000/year) | 30-day free trial with full portfolio access (no credit card required) | ~$37.9B FY25 revenue (~$250B market cap) |
+| [Workato](https://workato.com) | Enterprise orchestration and iPaaS platform combining low-code workflow automation, API management, embedded integrations, and AI copilots. | $75/month (Workato Pro, up to 3 users; scales by credit tier) | Free forever plan with a one-time grant of 50,000 credits | $5.7B valuation (~$150M+ ARR) |
+| [Zapier](https://zapier.com) | Market-leading no-code workflow automation platform connecting over 7,000 web applications with triggers, multi-step Zaps, tables, interfaces, and AI agents. | $19.99/month billed annually ($29.99/month monthly) for 750 tasks | Free forever plan: 100 tasks/month, 2-step Zaps only, 15-minute polling | $5B valuation (~$310M–$400M ARR) |
+| [Boomi Enterprise Platform](https://boomi.com) | Cloud-native intelligent integration and automation platform offering low-code iPaaS, API management, master data hub, and B2B/EDI management. | $99/month (Pay-As-You-Go) + $0.05 per Boomi Message | 30-day free trial (Test Mode only, capped at 100 documents / 10 MB per test run) | $4B buyout valuation ($500M+ ARR) |
+| [SnapLogic](https://snaplogic.com) | Generative integration platform using AI-assisted SnapGPT pipelines to connect cloud applications, APIs, and data warehouses without hand-coding. | ~$9,000/year (entry-level professional/developer subscription) | Request-based demo / sales-guided sandbox trial (no self-serve free tier) | $1B valuation (~$72M–$350M est. revenue) |
+| [Tray.io (Tray.ai)](https://tray.ai) | Low-code enterprise integration and AI automation platform enabling teams to build complex API workflows and customer-facing embedded integrations at scale. | $50/month (Helix Builder) + compute units; Tray Pro ~$500/month | Free forever plan with one-time starter credit & limited workspaces; 30-day free trial for full iPaaS | $600M+ valuation (~$70M ARR) |
+| [Jitterbit](https://jitterbit.com) | Low-code enterprise iPaaS platform uniting API integration, EDI, app builder, and workflow automation for hybrid cloud environments. | ~$1,000+/month (quote-based annual contracts) | Request-based Harmony free trial (no permanent free tier) | ~$105M est. annual revenue (PE-backed) |
+| [Celigo](https://celigo.com) | Intelligent iPaaS platform specializing in pre-built, AI-assisted integrations across ERP (NetSuite, SAP), CRM, e-commerce, and finance systems. | ~$600/month ($7,000+/year) | Free forever plan: 1 active flow between 2 endpoints; plus 30-day full-access free trial | ~$92M–$95M ARR |
+| [Make (formerly Integromat)](https://make.com) | Visual cloud automation and integration platform allowing users to design, build, and automate complex branching scenarios across thousands of apps. | $9–$12/month billed annually ($16/month monthly) for 10,000 credits | Free forever plan: 1,000 credits (operations)/month, up to 2 active scenarios, 15-min interval | ~$52M–$53M est. revenue (Celonis subsidiary, $13B parent valuation) |
